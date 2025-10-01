@@ -14,6 +14,7 @@ document.getElementById('searchInput').addEventListener('input', function () {
 
   if (!matchFound) {
     NF.style.display = 'block';
+    
     console.log('No matches found');
   }
 });

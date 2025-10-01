@@ -1,0 +1,23 @@
+  <section>
+    <h2>Massive sinkhole swallows part of a Bangkok road, forcing evacuations in Thailand's capital</h2>
+    <poleke><strong><img src="https://assets1.cbsnewsstatic.com/hub/i/r/2025/09/25/0aa0b1a5-d3d5-41c3-bfcc-7510c7420f5f/thumbnail/620x413/f15e7dda05b886689e6fe1d7dfe9e6b4/bangkok-sinkhole-2236632595.jpg" alt=""></strong></poleke>
+    <br>
+    <refferance>An aerial view of a massive sinkhole that opened near the Vajira Hospital in Bangkok, Thailand, Sept. 24, 2025.</refferance>
+    <br>
+    <p>
+      Bangkok — A massive sinkhole swallowed part of a major road in Bangkok on Wednesday, disrupting traffic, damaging infrastructure and prompting evacuations in the surrounding area. 
+
+      There were no casualties, but three vehicles were damaged by the collapse, regional Governor Chadchart Sittipunt said, adding that officials believe the sinkhole was caused by construction work at an underground train station.
+
+      Videos of the collapse show a section of the road slowly sinking, pulling down several electricity poles and damaging water pipes. Cars tried to back away as the hole grew larger and completely severed the four-lane road. One edge of the hole stopped in front of a police station, exposing its underground structure.
+    </p>
+
+    <p>Dates</p>
+  </section>
+
+  <iframe 
+  src="https://www.youtube.com/embed/I8A4jd6Ix2g?autoplay=1&loop=1&playlist=I8A4jd6Ix2g&mute=1" 
+  frameborder="0" 
+  allow="autoplay; encrypted-media" 
+  allowfullscreen>
+</iframe>
